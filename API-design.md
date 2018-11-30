@@ -20,7 +20,7 @@
 
 ****
 
-## 1. 登陆
+## 登陆
   
 ```
 url：otc/login
@@ -42,7 +42,7 @@ uid：主键
 user_status: success,failed//登陆状态值，成功，失败
 aduit_status: audited,unaudited//已审核,未审核 
 ```
-## 2. 注册
+## 注册
 	
   
 ```
@@ -69,7 +69,7 @@ status: 状态返回
 errCode:错误码
 errMsg: 错误信息描述
 ```
-## 3. 忘记密码
+## 忘记密码
 
 忘记密码使用应该是邮箱或者手机号，发送随机数给对应的手机或者邮箱
 	
@@ -123,7 +123,7 @@ response body
 }
 ```
 
-## 4. 审核状态
+## 审核状态
 
 **获取审核状态**
 ```
@@ -137,7 +137,7 @@ response body:
 	audit_status: “unaudited”
 }
 ```
-## 5. 抢单
+## 抢单
 1. 抢单列表
 	方案：
 		使用websocket推送
@@ -227,7 +227,7 @@ order_id: 订单id
 
 
 
-## 6.支付
+## 支付
 
 **去付款**
 二次输入密码确认,订单信息里面会有支付的信息
@@ -258,7 +258,7 @@ order_id: 订单id
 }
 ```
 
-## 7.订单
+## 订单
 **订单列表数据获取**
 可能需要支持字段搜索
 ```
@@ -297,9 +297,9 @@ grap_timestamp: 抢单时间
 accomplish_timestamp: 订单完成时间
 ```
 
-## 8. 个人设置
+## 个人设置
 
-### 1.个人设置信息
+### 个人设置信息
 **获取个人设置信息**
 ```
 url： otc/infos/{uid}
@@ -336,7 +336,7 @@ response body:
 }
 ```
 
-### 2.推送设置
+### 推送设置
 **获取推送设置信息**
 ```
 url: otc/settings/{uid}
@@ -370,7 +370,7 @@ response body:
 	status:"success"
 }
 ```
-### 3. 收款账户信息
+### 收款账户信息
 **获取收款账户信息**
 ```
 url: otc/settings/payment-account/{uid}
@@ -507,7 +507,7 @@ response body:
 	status: "success"
 }
 ```
-### 4. 身份认证
+### 身份认证
 **获取身份认证信息**
 ```
 url: otc/settings/identity/{uid}
@@ -552,7 +552,7 @@ method: put
 
 ```
 
-## 9.退出
+## 退出
 
 ```
 url: otc/logout
@@ -564,7 +564,7 @@ response body:
 }
 ```
 
-## 10.session验证
+## session验证
 
 ```
 url: otc/verification/sessions/{uid}
